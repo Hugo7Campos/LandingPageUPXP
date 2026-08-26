@@ -1,18 +1,552 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROJETO UPXP</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <meta name="description" content="Conheça o curso de Análise e Desenvolvimento de Sistemas (ADS) — tecnologia como carreira real. Quiz interativo, voucher e muito mais." />
+  <title>ADS — Análise e Desenvolvimento de Sistemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-    <h1>PROJETO UPXP</h1>
-    <header>
-        
-    </header>
-</body>
 
+  <!-- ===== NAV ===== -->
+  <nav id="navbar" role="navigation" aria-label="Menu principal">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Início">
+        <span class="logo-bracket">&lt;/&gt;</span>
+        <span class="logo-text">ADS</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#sobre" class="nav-link">O que é ADS</a></li>
+        <li><a href="#materias" class="nav-link">O que você aprende</a></li>
+        <li><a href="#mercado" class="nav-link">Mercado</a></li>
+        <li><a href="#caminhos" class="nav-link">Caminhos</a></li>
+        <li><a href="#quiz-section" class="nav-link nav-cta">Fazer Quiz</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== TELA 1: APRESENTAÇÃO ===== -->
+  <main id="screen-presentation">
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-particles" id="hero-particles"></div>
+      <div class="hero-content fade-in-up">
+        <div class="hero-badge">
+          <span class="terminal-dot"></span>
+          <span class="mono">$ curso técnico</span>
+        </div>
+        <h1 class="hero-title">
+          Você usa tecnologia<br />
+          todos os dias.<br />
+          <span class="gradient-text">Já imaginou ser a pessoa<br />que cria ela?</span>
+        </h1>
+        <p class="hero-subtitle">
+          Seu futuro pode começar com uma linha de código.
+        </p>
+        <div class="hero-journey">
+          <span class="journey-step">Conhecer</span>
+          <span class="journey-arrow">→</span>
+          <span class="journey-step">Descobrir</span>
+          <span class="journey-arrow">→</span>
+          <span class="journey-step">Testar</span>
+          <span class="journey-arrow">→</span>
+          <span class="journey-step journey-highlight">Ganhar 🍫</span>
+        </div>
+        <a href="#sobre" class="btn btn-primary hero-cta">Começar a jornada</a>
+      </div>
+      <div class="hero-code-block">
+        <div class="code-window">,
+          <div class="code-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="code-filename">ads.js</span>
+          </div>
+          <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">meuFuturo</span> = {
+  curso: <span class="c-str">"ADS"</span>,
+  anos: <span class="c-num">2</span>,
+  possibilidades: <span class="c-str">"infinitas"</span>,
+  <span class="c-func">comecar</span>() {
+    <span class="c-keyword">return</span> <span class="c-str">"agora mesmo 🚀"</span>;
+  }
+};
+
+<span class="c-func">console</span>.log(meuFuturo.comecar());</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE É ADS -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">O QUE É ADS</span>
+          <h2 class="section-title">Análise e Desenvolvimento<br />de Sistemas</h2>
+          <p class="section-desc">
+            ADS é o curso que ensina você a criar soluções tecnológicas do zero.<br />
+            De apps a sistemas web — tudo o que você usa tem alguém por trás que construiu.
+          </p>
+        </div>
+        <div class="cards-grid-3">
+          <div class="card card-glow fade-in-up" data-delay="0">
+            <div class="card-icon">🛠️</div>
+            <h3 class="card-title">Criar</h3>
+            <p class="card-text">Você vai aprender a construir aplicativos, sites e sistemas do zero usando código real.</p>
+          </div>
+          <div class="card card-glow fade-in-up" data-delay="100">
+            <div class="card-icon">🔍</div>
+            <h3 class="card-title">Resolver</h3>
+            <p class="card-text">Vai entender como identificar problemas e criar soluções digitais para o dia a dia das pessoas.</p>
+          </div>
+          <div class="card card-glow fade-in-up" data-delay="200">
+            <div class="card-icon">🚀</div>
+            <h3 class="card-title">Transformar</h3>
+            <p class="card-text">Tecnologia muda vidas. Você vai ter as ferramentas para fazer isso acontecer de verdade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VOCÊ VAI APRENDER (GRADE CURRICULAR) -->
+    <section id="materias" class="section section-dark">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">GRADE CURRICULAR</span>
+          <h2 class="section-title">O que você vai aprender</h2>
+          <p class="section-desc">Confira as matérias organizadas por período letivo.</p>
+        </div>
+
+        <div class="tabs-container fade-in-up">
+          <div class="tabs-header" role="tablist" aria-label="Períodos do curso">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1">1º Período</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2">2º Período</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3">3º Período</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-4" id="tab-4">4º Período</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-5" id="tab-5">5º Período</button>
+          </div>
+
+          <div class="tabs-content">
+            <!-- 1º PERÍODO -->
+            <div id="panel-1" role="tabpanel" tabindex="0" aria-labelledby="tab-1" class="tab-panel active">
+              <div class="subjects-grid">
+                <div class="subject-card"><span class="subject-icon">💬</span><strong>Linguagem e Interação</strong></div>
+                <div class="subject-card"><span class="subject-icon">🚀</span><strong>Extensão I</strong></div>
+                <div class="subject-card"><span class="subject-icon">🧠</span><strong>Pensamento Computacional</strong></div>
+                <div class="subject-card"><span class="subject-icon">🌐</span><strong>Desenvolvimento para Internet</strong></div>
+                <div class="subject-card"><span class="subject-icon">💻</span><strong>Ambientação Tech</strong></div>
+                <div class="subject-card"><span class="subject-icon">🔒</span><strong>Cybersegurança</strong></div>
+                <div class="subject-card"><span class="subject-icon">⚖️</span><strong>Direito Digital</strong></div>
+              </div>
+            </div>
+
+            <!-- 2º PERÍODO -->
+            <div id="panel-2" role="tabpanel" tabindex="0" aria-labelledby="tab-2" class="tab-panel hidden-panel">
+              <div class="subjects-grid">
+                <div class="subject-card"><span class="subject-icon">🚀</span><strong>Extensão II</strong></div>
+                <div class="subject-card"><span class="subject-icon">🛠️</span><strong>Labs Tools I</strong></div>
+                <div class="subject-card"><span class="subject-icon">🤝</span><strong>Oficina de Empregabilidade e Networking</strong></div>
+                <div class="subject-card"><span class="subject-icon">🌍</span><strong>Diversidade Cultural, Cidadania e Sustentabilidade</strong></div>
+                <div class="subject-card"><span class="subject-icon">💻</span><strong>Programação de Computadores</strong></div>
+                <div class="subject-card"><span class="subject-icon">📋</span><strong>Engenharia de Requisitos</strong></div>
+                <div class="subject-card"><span class="subject-icon">🎨</span><strong>Design Front End</strong></div>
+                <div class="subject-card"><span class="subject-icon">🖧</span><strong>Fundamentos de Redes de Computadores</strong></div>
+                <div class="subject-card"><span class="subject-icon">🧪</span><strong>Testing, Compliance e Quality Assurance</strong></div>
+              </div>
+            </div>
+
+            <!-- 3º PERÍODO -->
+            <div id="panel-3" role="tabpanel" tabindex="0" aria-labelledby="tab-3" class="tab-panel hidden-panel">
+              <div class="subjects-grid">
+                <div class="subject-card"><span class="subject-icon">🚀</span><strong>Extensão III</strong></div>
+                <div class="subject-card"><span class="subject-icon">📦</span><strong>Desenvolvimento Orientado a Objetos</strong></div>
+                <div class="subject-card"><span class="subject-icon">🗄️</span><strong>Banco de Dados e SQL</strong></div>
+                <div class="subject-card"><span class="subject-icon">🏗️</span><strong>Análise e Projeto de Software</strong></div>
+                <div class="subject-card"><span class="subject-icon">☁️</span><strong>Cloud Computing</strong></div>
+                <div class="subject-card"><span class="subject-icon">🐍</span><strong>Análise de Dados com Python</strong></div>
+                <div class="subject-card"><span class="subject-icon">🛠️</span><strong>Labs Tools II</strong></div>
+                <div class="subject-card"><span class="subject-icon">🔮</span><strong>Inovação, Tecnologias e Futurismo</strong></div>
+              </div>
+            </div>
+
+            <!-- 4º PERÍODO -->
+            <div id="panel-4" role="tabpanel" tabindex="0" aria-labelledby="tab-4" class="tab-panel hidden-panel">
+              <div class="subjects-grid">
+                <div class="subject-card"><span class="subject-icon">🚀</span><strong>Extensão IV</strong></div>
+                <div class="subject-card"><span class="subject-icon">⚙️</span><strong>Desenvolvimento Back End</strong></div>
+                <div class="subject-card"><span class="subject-icon">🏗️</span><strong>Laboratório de Software I - Projeto</strong></div>
+                <div class="subject-card"><span class="subject-icon">🎨</span><strong>Desenvolvimento Front End</strong></div>
+                <div class="subject-card"><span class="subject-icon">⚡</span><strong>Performance de Banco de Dados</strong></div>
+                <div class="subject-card"><span class="subject-icon">💡</span><strong>Empreendedorismo</strong></div>
+                <div class="subject-card"><span class="subject-icon">🌱</span><strong>ESG: Ambiental, Social e Governança</strong></div>
+                <div class="subject-card"><span class="subject-icon">🛠️</span><strong>Labs Tools III</strong></div>
+              </div>
+            </div>
+
+            <!-- 5º PERÍODO -->
+            <div id="panel-5" role="tabpanel" tabindex="0" aria-labelledby="tab-5" class="tab-panel hidden-panel">
+              <div class="subjects-grid">
+                <div class="subject-card"><span class="subject-icon">🚀</span><strong>Extensão V</strong></div>
+                <div class="subject-card"><span class="subject-icon">🔄</span><strong>DevOps Tools</strong></div>
+                <div class="subject-card"><span class="subject-icon">🧩</span><strong>Frameworks de Desenvolvimento</strong></div>
+                <div class="subject-card"><span class="subject-icon">📱</span><strong>Desenvolvimento Mobile</strong></div>
+                <div class="subject-card"><span class="subject-icon">⌨️</span><strong>Laboratório de Software II - Implementação</strong></div>
+                <div class="subject-card"><span class="subject-icon">🛠️</span><strong>Labs Tools IV</strong></div>
+                <div class="subject-card"><span class="subject-icon">📊</span><strong>Gestão Ágil de Projetos</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FERRAMENTAS -->
+    <section id="ferramentas" class="section">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">FERRAMENTAS</span>
+          <h2 class="section-title">O que você vai usar</h2>
+          <p class="section-desc">Ferramentas reais usadas por profissionais de tecnologia no mercado de trabalho.</p>
+        </div>
+        <div class="tools-grid">
+          <div class="tool-card fade-in-up" data-delay="0">
+            <div class="tool-icon-box" style="background: #007ACC20; border-color: #007ACC40;">
+              <span class="tool-icon">⚡</span>
+            </div>
+            <strong>VS Code</strong>
+            <small>Editor de código</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="60">
+            <div class="tool-icon-box" style="background: #F0503120; border-color: #F0503140;">
+              <span class="tool-icon">🌿</span>
+            </div>
+            <strong>Git &amp; GitHub</strong>
+            <small>Versionar e compartilhar código</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="120">
+            <div class="tool-icon-box" style="background: #A259FF20; border-color: #A259FF40;">
+              <span class="tool-icon">🎨</span>
+            </div>
+            <strong>Figma</strong>
+            <small>Design de interfaces</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="180">
+            <div class="tool-icon-box" style="background: #0D6EFD20; border-color: #0D6EFD40;">
+              <span class="tool-icon">☕</span>
+            </div>
+            <strong>NetBeans</strong>
+            <small>IDE para Java</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="240">
+            <div class="tool-icon-box" style="background: #22C55E20; border-color: #22C55E40;">
+              <span class="tool-icon">🧩</span>
+            </div>
+            <strong>Portugol</strong>
+            <small>Lógica em português</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="300">
+            <div class="tool-icon-box" style="background: #6366F120; border-color: #6366F140;">
+              <span class="tool-icon">🖥️</span>
+            </div>
+            <strong>VirtualBox</strong>
+            <small>Máquinas virtuais</small>
+          </div>
+          <div class="tool-card fade-in-up" data-delay="360">
+            <div class="tool-icon-box" style="background: #06B6D420; border-color: #06B6D440;">
+              <span class="tool-icon">🔌</span>
+            </div>
+            <strong>Cisco Packet Tracer</strong>
+            <small>Simulação de redes</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MERCADO DE TRABALHO -->
+    <section id="mercado" class="section section-dark">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">MERCADO DE TRABALHO</span>
+          <h2 class="section-title">O que você pode ser</h2>
+          <p class="section-desc">Exemplos de cargos que existem na área de tecnologia — sem afirmar vagas abertas.<br />O mercado muda o tempo todo.</p>
+        </div>
+        <div class="careers-grid">
+          <div class="career-badge fade-in-up" data-delay="0"><span>👨‍💻</span> Desenvolvedor(a) Web</div>
+          <div class="career-badge fade-in-up" data-delay="30"><span>📱</span> Dev Mobile</div>
+          <div class="career-badge fade-in-up" data-delay="60"><span>🎨</span> UX/UI Designer</div>
+          <div class="career-badge fade-in-up" data-delay="90"><span>🚀</span> Desenvolvedor Full Stack</div>
+          <div class="career-badge fade-in-up" data-delay="120"><span>🗄️</span> DBA (Banco de Dados)</div>
+          <div class="career-badge fade-in-up" data-delay="150"><span>🔒</span> Analista de Segurança</div>
+          <div class="career-badge fade-in-up" data-delay="180"><span>🧪</span> QA / Testador(a)</div>
+          <div class="career-badge fade-in-up" data-delay="210"><span>☁️</span> Engenheiro(a) Cloud</div>
+          <div class="career-badge fade-in-up" data-delay="240"><span>🤖</span> Analista de Dados</div>
+          <div class="career-badge fade-in-up" data-delay="270"><span>🧠</span> Analista de Sistemas</div>
+          <div class="career-badge fade-in-up" data-delay="300"><span>🏗️</span> Arquiteto(a) de Software</div>
+          <div class="career-badge fade-in-up" data-delay="330"><span>🛠️</span> Analista de Suporte</div>
+        </div>
+
+        <!-- ONDE TRABALHAR -->
+        <div class="where-section fade-in-up">
+          <h3 class="where-title">Onde essas áreas existem?</h3>
+          <p class="where-subtitle">Filtre por localização para ver exemplos. As oportunidades podem mudar conforme cada empresa.</p>
+          <div class="where-filter" role="group" aria-label="Filtro de localização">
+            <button class="filter-btn active" data-filter="cascavel" id="filter-cascavel">📍 Cascavel</button>
+            <button class="filter-btn" data-filter="brasil" id="filter-brasil">🇧🇷 Brasil</button>
+            <button class="filter-btn" data-filter="remoto" id="filter-remoto">🌐 Remoto</button>
+          </div>
+          <div class="companies-list" id="companies-list">
+            <!-- preenchido pelo JS -->
+          </div>
+          <p class="where-disclaimer">⚠️ Isso são exemplos de empresas e áreas — não indica vagas abertas ou contratação ativa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUAL CAMINHO COMBINA COM VOCÊ -->
+    <section id="caminhos" class="section">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">DESCUBRA SEU CAMINHO</span>
+          <h2 class="section-title">Qual perfil é mais você?</h2>
+          <p class="section-desc">Clique em um caminho para saber mais sobre ele.</p>
+        </div>
+        <div class="paths-grid">
+          <div class="path-card fade-in-up" data-delay="0" id="path-frontend" role="button" tabindex="0" aria-label="Ver detalhes do caminho Front-End" data-path="frontend">
+            <div class="path-emoji">🎨</div>
+            <h3>Front-End</h3>
+            <p>Criar o visual dos sites e apps — o que o usuário vê e usa.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="50" id="path-backend" role="button" tabindex="0" aria-label="Ver detalhes do caminho Back-End" data-path="backend">
+            <div class="path-emoji">⚙️</div>
+            <h3>Back-End</h3>
+            <p>O "motor" dos sistemas — lógica, banco de dados e servidor.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="100" id="path-fullstack" role="button" tabindex="0" aria-label="Ver detalhes do caminho Full Stack" data-path="fullstack">
+            <div class="path-emoji">🚀</div>
+            <h3>Full Stack</h3>
+            <p>Faz os dois lados: visual e o servidor. Resolve o projeto inteiro.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="150" id="path-analista" role="button" tabindex="0" aria-label="Ver detalhes do caminho Analista de Sistemas" data-path="analista">
+            <div class="path-emoji">🧠</div>
+            <h3>Analista de Sistemas</h3>
+            <p>Entende o problema e planeja como o sistema vai funcionar.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="200" id="path-qa" role="button" tabindex="0" aria-label="Ver detalhes do caminho QA / Tester" data-path="qa">
+            <div class="path-emoji">🧪</div>
+            <h3>QA / Tester</h3>
+            <p>O caçador de bugs. Garante que nada vai dar erro pro usuário.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="250" id="path-dados" role="button" tabindex="0" aria-label="Ver detalhes do caminho Analista de Dados" data-path="dados">
+            <div class="path-emoji">📊</div>
+            <h3>Analista de Dados</h3>
+            <p>Transformar números e tabelas em informações valiosas.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="300" id="path-seguranca" role="button" tabindex="0" aria-label="Ver detalhes do caminho Segurança da Informação" data-path="seguranca">
+            <div class="path-emoji">🔒</div>
+            <h3>Segurança</h3>
+            <p>Proteger sistemas e dados contra invasões e fraudes.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="350" id="path-uxui" role="button" tabindex="0" aria-label="Ver detalhes do caminho UX/UI Designer" data-path="uxui">
+            <div class="path-emoji">✨</div>
+            <h3>UX/UI Designer</h3>
+            <p>Desenhar a experiência para ser bonita e fácil de usar.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="400" id="path-mobile" role="button" tabindex="0" aria-label="Ver detalhes do caminho Mobile" data-path="mobile">
+            <div class="path-emoji">📱</div>
+            <h3>Mobile</h3>
+            <p>Criar aplicativos para celular — iOS e Android.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+          <div class="path-card fade-in-up" data-delay="450" id="path-cloud" role="button" tabindex="0" aria-label="Ver detalhes do caminho Cloud / DevOps" data-path="cloud">
+            <div class="path-emoji">☁️</div>
+            <h3>Cloud & DevOps</h3>
+            <p>Cuidar dos servidores na nuvem e automação de entregas.</p>
+            <span class="path-cta">Saber mais →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE DE CARREIRA -->
+    <section id="timeline" class="section section-dark">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <span class="section-tag">JORNADA</span>
+          <h2 class="section-title">Como sua carreira pode crescer</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item fade-in-up" data-delay="0">
+            <div class="timeline-dot">1</div>
+            <div class="timeline-content">
+              <h4>Início do curso</h4>
+              <p>Você aprende lógica, programação básica e ferramentas profissionais.</p>
+              <span class="timeline-tag">Ano 1</span>
+            </div>
+          </div>
+          <div class="timeline-item fade-in-up" data-delay="100">
+            <div class="timeline-dot">2</div>
+            <div class="timeline-content">
+              <h4>Primeiro projeto real</h4>
+              <p>Você constrói um sistema ou site completo — algo que vai no portfólio.</p>
+              <span class="timeline-tag">Ano 2</span>
+            </div>
+          </div>
+          <div class="timeline-item fade-in-up" data-delay="200">
+            <div class="timeline-dot">3</div>
+            <div class="timeline-content">
+              <h4>Estágio ou freela</h4>
+              <p>Com o portfólio pronto, muita gente começa a trabalhar ainda no curso.</p>
+              <span class="timeline-tag">Durante ou após o curso</span>
+            </div>
+          </div>
+          <div class="timeline-item fade-in-up" data-delay="300">
+            <div class="timeline-dot">4</div>
+            <div class="timeline-content">
+              <h4>Emprego ou empreendedorismo</h4>
+              <p>Trabalhar em empresa, como freelancer ou criar o próprio negócio digital.</p>
+              <span class="timeline-tag">Curto/médio prazo</span>
+            </div>
+          </div>
+          <div class="timeline-item fade-in-up" data-delay="400">
+            <div class="timeline-dot">🚀</div>
+            <div class="timeline-content">
+              <h4>Especialização ou ensino superior</h4>
+              <p>ADS é a base para cursar Ciência da Computação, Engenharia de Software e muito mais.</p>
+              <span class="timeline-tag">O futuro é seu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA QUIZ -->
+    <section id="quiz-section" class="section quiz-cta-section">
+      <div class="container">
+        <div class="quiz-cta-box fade-in-up">
+          <div class="quiz-cta-deco">🎮</div>
+          <h2 class="quiz-cta-title">Pronto para testar o que aprendeu?</h2>
+          <p class="quiz-cta-desc">7 perguntas • 2 minutos • Acerte 4 ou mais e <strong>ganhe um bombom</strong> 🍫</p>
+          <button class="btn btn-primary btn-large" id="start-quiz-btn" aria-label="Iniciar o quiz">
+            Iniciar Quiz →
+          </button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- CTA FLUTUANTE MOBILE -->
+    <a href="#quiz-section" class="mobile-cta-fab" aria-label="Ir para o Quiz" id="mobile-cta-fab">
+      <span class="fab-icon">🎮</span> Fazer Quiz
+    </a>
+
+  </main>
+
+  <!-- ===== TELA 2: QUIZ ===== -->
+  <div id="screen-quiz" class="screen hidden" role="main" aria-label="Quiz">
+    <div class="quiz-wrapper">
+      <div class="quiz-header">
+        <button class="quiz-back-btn" id="quiz-back-btn" aria-label="Voltar para apresentação">← Voltar</button>
+        <div class="quiz-meta">
+          <span class="quiz-progress-text" id="quiz-progress-text" aria-live="polite">Pergunta 1 de 7</span>
+          <div class="quiz-timer" id="quiz-timer" aria-live="polite" aria-atomic="true">
+            <span class="timer-icon">⏱️</span>
+            <span class="timer-value" id="timer-value">2:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-progress-bar-wrap" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="7" aria-label="Progresso do quiz">
+        <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-question-card" id="quiz-question-card">
+          <p class="quiz-q-number" id="quiz-q-number">Q1</p>
+          <h2 class="quiz-question-text" id="quiz-question-text"></h2>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-input-wrap hidden" id="quiz-input-wrap">
+            <label for="quiz-text-answer" class="quiz-input-label">Sua resposta:</label>
+            <input type="text" id="quiz-text-answer" class="quiz-text-input" placeholder="Digite aqui..." autocomplete="off" maxlength="200" />
+          </div>
+          <button class="btn btn-primary quiz-next-btn" id="quiz-next-btn" disabled aria-label="Próxima pergunta">
+            Próxima →
+          </button>
+        </div>
+      </div>
+      <div class="quiz-score-live">
+        <span id="quiz-score-live">Pontos: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TELA 3: RESULTADO ===== -->
+  <div id="screen-result" class="screen hidden" role="main" aria-label="Resultado do Quiz">
+    <div class="result-wrapper">
+      <div class="result-card" id="result-card">
+        <!-- preenchido pelo JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL: CAMINHOS ===== -->
+  <div id="path-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Fechar modal">✕</button>
+      <div class="modal-emoji" id="modal-emoji"></div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <ul id="modal-skills" class="modal-skills"></ul>
+      <div class="modal-footer">
+        <a href="#quiz-section" class="btn btn-primary" id="modal-quiz-link">Fazer o Quiz →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MODAL: BOMBOM CONFIRMAÇÃO ===== -->
+  <div id="candy-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="candy-modal-title">
+    <div class="modal-box modal-candy">
+      <div class="candy-emoji-big">🍫</div>
+      <h3 id="candy-modal-title" class="modal-title">Boa! Você foi buscar seu bombom!</h3>
+      <p class="modal-desc">Mostre seu voucher para a pessoa responsável e retire seu prêmio. Parabéns pelo desempenho!</p>
+      <button class="btn btn-primary" id="candy-modal-close">Entendido! 🎉</button>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;/&gt;</span>
+          <span class="logo-text">ADS</span>
+          <p>Análise e Desenvolvimento de Sistemas</p>
+        </div>
+        <div class="footer-links">
+          <a href="#sobre">O que é ADS</a>
+          <a href="#materias">Grade Curricular</a>
+          <a href="#mercado">Mercado</a>
+          <a href="#quiz-section">Fazer Quiz</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 — Conteúdo educativo. Vagas e empresas citadas são exemplos — não garantem vagas abertas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
 </html>
