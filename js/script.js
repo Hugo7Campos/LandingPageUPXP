@@ -438,11 +438,20 @@ function renderQuestion() {
   if (q.type === 'multiple') {
     optionsEl.classList.remove('hidden');
     inputWrap.classList.add('hidden');
-    optionsEl.innerHTML = q.options
+    
+    // Copiar e embaralhar as opções
+    const shuffledOptions = [...q.options];
+    for (let i = shuffledOptions.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffledOptions[i], shuffledOptions[j]] = [shuffledOptions[j], shuffledOptions[i]];
+    }
+    const letters = ['A', 'B', 'C', 'D'];
+
+    optionsEl.innerHTML = shuffledOptions
       .map(
-        (opt) => `
-      <button class="quiz-option" data-correct="${opt.correct}" aria-label="Opção ${opt.letter}: ${opt.text}">
-        <span class="option-letter">${opt.letter}</span>
+        (opt, index) => `
+      <button class="quiz-option" data-correct="${opt.correct}" aria-label="Opção ${letters[index]}: ${opt.text}">
+        <span class="option-letter">${letters[index]}</span>
         <span>${opt.text}</span>
       </button>`
       )
